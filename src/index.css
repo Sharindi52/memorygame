@@ -1,0 +1,161 @@
+
+body {
+  background-color: #1b263b; 
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  color: #e9eef5; 
+}
+
+.App {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+
+button {
+  margin-bottom: 15px;
+  padding: 10px 30px;
+  background: linear-gradient(90deg, #5d9e4a, #3949ab);
+  color: #000000bb;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 1.5rem; 
+  font-weight: 800;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+    background: linear-gradient(90deg, #9fbd6f, #21833a);
+    transform: scale(1.03);
+}
+
+/* Collums setup */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 140px);
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* Cards setup */
+
+.card {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  perspective: 1000px;
+}
+
+/* flip animation */
+
+.card div {
+   width: 100%;
+   height: 100%;
+   position: absolute;
+   transform-style: preserve-3d;
+   transition: transform 0.6s ease;
+}
+
+/* front/back rounded & shadow */
+
+.card .front,
+.card .back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  backface-visibility: hidden;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* card fontside */
+
+.card .front {
+   background-color: #8aa195af; 
+   transform: rotateY(180deg);
+}
+
+/*card backside */
+.card .back {
+  background: linear-gradient(145deg, #bebd78, #a7a151);
+  color: #7d8550;
+ 
+}
+
+
+.card:hover .back {
+  box-shadow: 0 0 15px rgba(141, 226, 215, 0.418);
+  transform: scale(1.05);
+}
+
+
+
+/* flip effect */
+
+.flipped {
+  transform: rotateY(180deg);
+}
+
+
+.won {
+  color: #7aee1a;
+  font-weight: 600;
+  font-size: 1.3rem;
+  margin-top: 20px;
+}
+
+/* Inside image */
+.card .front img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+
+h2{
+  color: #4fc3f7;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 2.5rem; 
+  padding-top :10px
+}
+
+/* moves*/
+p{
+  font-size: 1.5rem;
+  margin: 10px 0;
+  color: #f0f0f0;
+  text-align: center;
+  font-weight: 600;
+
+
+}
+
+
+/* Timer container */
+.timer {
+  display: inline-flex;        
+  align-items: center;         
+  justify-content: center;      
+  font-size: 18px;
+  font-weight: bold;
+  color: #e9eef5;
+  margin: 10px 0;
+}
+
+/* Timer icon */
+.timer img {
+  width: 40px !important;
+  height: 40px !important;
+  max-width: none;
+  max-height: none;
+  margin-right: 8px;
+  display: block;
+}
+
